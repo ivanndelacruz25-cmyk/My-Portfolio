@@ -1,0 +1,81 @@
+
+
+body {
+    font-family: Arial;
+    background-color: #170027;
+    margin: 0;
+    text-align: center;
+    color: white;
+}
+
+/* Navigation */
+nav {
+    background-color: #26003d;
+    padding: 20px;
+}
+
+nav h2 {
+    color: #e8b7ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: #d66aff;
+}
+
+/* Main Section */
+section {
+    background-color: #30004d;
+    margin: 40px auto;
+    padding: 40px;
+    width: 70%;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #8500cc;
+}
+
+/* Profile Picture */
+img {
+    border-radius: 50%;
+    border: 4px solid #d66aff;
+    box-shadow: 0 0 15px #b000ff;
+}
+
+/* Headings */
+h1 {
+    color: #e8b7ff;
+}
+
+h3 {
+    color: #d66aff;
+}
+
+/* Paragraphs */
+p {
+    color: #f0d9ff;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background-color: #26003d;
+    color: white;
+    padding: 15px;
+}
+
+/* Mobile Design */
+@media screen and (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    section {
+        width: 80%;
+        padding: 20px;
+    }
+}
